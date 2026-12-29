@@ -77,11 +77,9 @@ export default function CreateOrder() {
     }
 
     const doc = new jsPDF();
-
     doc.setFontSize(18);
     doc.setFont(undefined, "bold");
     doc.text("Daily Hotel Order", 14, 18);
-
     doc.setFontSize(10);
     doc.setFont(undefined, "normal");
     doc.text(`Order Date: ${orderDate}`, 14, 27);
@@ -147,6 +145,7 @@ export default function CreateOrder() {
         body: rows,
         theme: "grid",
         styles: {
+          fontStyle: "bold",
           fontSize: 10,
           cellPadding: 1.5,
         },
@@ -232,6 +231,7 @@ export default function CreateOrder() {
       body: grandTotalRows,
       theme: "grid",
       styles: {
+        fontStyle: "bold",
         fontSize: 10,
         cellPadding: 1.5,
       },
@@ -279,6 +279,7 @@ export default function CreateOrder() {
       theme: "grid",
       styles: {
         fontSize: 9,
+         fontStyle: "bold",
         cellPadding: 1.5,
         halign: "center",
       },
